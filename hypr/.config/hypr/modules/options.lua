@@ -15,6 +15,7 @@ hl.config({
 
   binds = {
     disable_keybind_grabbing = true,
+    drag_center_window = false,
     movefocus_cycles_fullscreen = true,
     workspace_center_on = 1,
   },

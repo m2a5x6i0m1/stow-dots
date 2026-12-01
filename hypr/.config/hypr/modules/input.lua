@@ -9,7 +9,8 @@ hl.config({
 
   cursor = {
     hide_on_key_press = true,
-    no_hardware_cursors = 1,
     inactive_timeout = 5,
+    no_hardware_cursors = 1,
+    no_warps = true,
   },
 })
