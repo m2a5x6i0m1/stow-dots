@@ -1,20 +1,20 @@
 local main_mod = "SUPER"
 
 local binds_table = {
-  { "ESCAPE", hl.dsp.window.close() },
-  { "U", hl.dsp.window.fullscreen() },
-  { "I", hl.dsp.window.float() },
+  { "ESCAPE",            hl.dsp.window.close() },
+  { "U",                 hl.dsp.window.fullscreen() },
+  { "I",                 hl.dsp.window.float() },
 
-  { "h", hl.dsp.focus({ direction = "left" }) },
-  { "j", hl.dsp.focus({ direction = "down" }) },
-  { "k", hl.dsp.focus({ direction = "up" }) },
-  { "l", hl.dsp.focus({ direction = "right" }) },
+  { "h",                 hl.dsp.focus({ direction = "left" }) },
+  { "j",                 hl.dsp.focus({ direction = "down" }) },
+  { "k",                 hl.dsp.focus({ direction = "up" }) },
+  { "l",                 hl.dsp.focus({ direction = "right" }) },
 
-  { "RETURN", "uwsm app -- ghostty" },
-  { "SHIFT + BACKSPACE", "~/.config/hypr/_refactor/scripts/power-menu.sh" },
-  { "P", "cliphist list | wofi --dmenu -k $XDG_CACHE_HOME/wofi-cliphist | cliphist decode | wl-copy" },
-  { "O", "wofi --show drun" },
-  { "F", "uwsm app -- firefox" },
+  { "RETURN",            "uwsm app -- ghostty" },
+  { "SHIFT + BACKSPACE", "~/.config/hypr/scripts/power-menu.sh" },
+  { "P",                 "cliphist list | wofi --dmenu -k $XDG_CACHE_HOME/wofi-cliphist | cliphist decode | wl-copy" },
+  { "O",                 "wofi --show drun" },
+  { "F",                 "uwsm app -- firefox" },
 }
 
 local applyBinds = function(binds)
