@@ -1,5 +1,3 @@
- # TODO: Better vim mode pugin
-
 # ---- ZINIT ----
 ZINIT_HOME="${XDG_DATA_HOME:-${HOME}/.local/share}/zinit/zinit.git"
 if [ ! -d "$ZINIT_HOME" ]; then
@@ -61,6 +59,13 @@ setopt hist_lex_words
 # -----------------
 
 # ---- keybindings ---- #
+# zinit light jeffreytse/zsh-vi-mode
+#
+# ZVM_SYSTEM_CLIPBOARD_ENABLED=true
+#
+# Change to Zsh's default readkey engine
+# ZVM_READKEY_ENGINE=$ZVM_READKEY_ENGINE_ZLE
+
 bindkey -v
 
 autoload -Uz edit-command-line
