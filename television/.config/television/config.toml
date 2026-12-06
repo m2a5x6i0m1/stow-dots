@@ -6,11 +6,10 @@ typo_resistance = true
 theme = "catppuccin"
 
 [ui.input_bar]
-border_type = "plain"
+prompt = " ^-^"
 
 [ui.status_bar]
 hidden = true
 
 [ui.preview_panel]
-border_type = "plain"
-size = 58
+size = 56
