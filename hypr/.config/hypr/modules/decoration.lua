@@ -13,7 +13,7 @@ hl.config({
   animations = { enabled = true },
 
   decoration = {
-    rounding = 4,
+    rounding = 2,
     rounding_power = 2,
 
     dim_inactive = true,
@@ -22,13 +22,11 @@ hl.config({
     shadow = { enabled = false },
 
     blur = {
-      enabled = false,
-      passes = 1,
-      size = 3,
-      brightness = 0.8,
-      contrast = 2,
-      vibrancy = 0.2,
-      vibrancy_darkness = 0.2,
+      enabled = true,
+      passes = 2,
+      size = 1,
+      brightness = 1.5,
+      contrast = 0.8,
     },
   },
 
