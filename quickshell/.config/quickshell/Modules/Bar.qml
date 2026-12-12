@@ -24,10 +24,10 @@ Scope {
       }
 
       margins {
-        top: 4
-        bottom: 2
-        left: 3
-        right: 3
+        top: 2
+        bottom: 0
+        left: 2
+        right: 2
       }
 
       implicitHeight: 23
@@ -36,7 +36,7 @@ Scope {
       Rectangle {
         anchors.fill: parent
         color: Colors.bg
-        radius: 4
+        radius: 2
 
         RowLayout {
           anchors.fill: parent
