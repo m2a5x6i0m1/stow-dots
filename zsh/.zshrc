@@ -59,21 +59,11 @@ setopt hist_lex_words
 # -----------------
 
 # ---- keybindings ---- #
-# zinit light jeffreytse/zsh-vi-mode
-#
-# ZVM_SYSTEM_CLIPBOARD_ENABLED=true
-#
-# Change to Zsh's default readkey engine
-# ZVM_READKEY_ENGINE=$ZVM_READKEY_ENGINE_ZLE
-
 bindkey -v
 
 autoload -Uz edit-command-line
 zle -N edit-command-line
 bindkey "^e" edit-command-line
-
-bindkey "^u" undo
-# bindkey "^r" redo
 
 autoload -Uz history-search-end
 zle -N history-beginning-search-backward-end history-search-end
@@ -85,6 +75,26 @@ bindkey "^j" history-beginning-search-forward-end
 bindkey "^[OA" history-beginning-search-backward-end
 bindkey "^[OB" history-beginning-search-forward-end
 # ---------------------
+
+# ---- keybindings WIP ---- #
+# zinit light jeffreytse/zsh-vi-mode
+# ZVM_SYSTEM_CLIPBOARD_ENABLED=true
+#
+# function zvm_after_init() {
+#
+#   autoload -Uz edit-command-line
+#   zle -N edit-command-line
+#
+#   bindkey -M viins "^e" edit-command-line
+#
+#   autoload -Uz history-search-end
+#   zle -N history-beginning-search-backward-end history-search-end
+#   zle -N history-beginning-search-forward-end history-search-end
+#
+#   bindkey -M viins "^k" history-beginning-search-backward-end
+#   bindkey -M viins "^j" history-beginning-search-forward-end
+# }
+# --------------------- #
 
 # ---- Syntax highlighting ----
 zinit light zsh-users/zsh-syntax-highlighting # Must be invoked after all zle -N calls and compinit (compinit calls zle -N under the hood)

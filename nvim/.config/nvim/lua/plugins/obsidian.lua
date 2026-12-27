@@ -30,7 +30,7 @@ return {
 
       daily_notes = {
         enabled = true,
-        folder = "daily-notes",
+        folder = "journal",
         default_tags = {},
       },
 
@@ -95,9 +95,9 @@ return {
     })
 
     -- stylua: ignore
-		vim.keymap.set("n", "<leader>nf", function()Snacks.picker.files({ cwd = "~/notes" })end, { desc = "Find" })
+    vim.keymap.set("n", "<leader>nf", function() Snacks.picker.files({ cwd = "~/notes" }) end, { desc = "Find" })
     -- stylua: ignore
-		vim.keymap.set("n", "<leader>ng", function()Snacks.picker.grep({ cwd = "~/notes" })end, { desc = "Grep" })
+    vim.keymap.set("n", "<leader>ng", function() Snacks.picker.grep({ cwd = "~/notes" }) end, { desc = "Grep" })
 
     vim.keymap.set("n", "<leader>nn", "<cmd>Obsidian new<cr>", { desc = "New" })
     vim.keymap.set("n", "<leader>nr", "<cmd>Obsidian rename<cr>", { desc = "Rename" })

@@ -23,5 +23,6 @@ return {
     code = { border = "thick" },
     sign = { enabled = false },
     yaml = { enabled = false },
+    dash = { enabled = false },
   },
 }

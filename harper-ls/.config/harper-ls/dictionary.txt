@@ -145,6 +145,7 @@ http
 httpie
 https
 hyprland
+hyprshot
 iFixit
 interstage
 ip
@@ -288,6 +289,7 @@ xh
 yazi
 yml
 yq
+yubikey
 zathura
 zfs
 zinit

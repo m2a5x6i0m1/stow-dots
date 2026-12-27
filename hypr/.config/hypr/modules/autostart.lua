@@ -2,7 +2,7 @@
 local start_table = {
   -- DE
   "uwsm app -- hypridle",
-  "uwsm app -- hyprsunset -t 3000",
+  "uwsm app -- hyprsunset -t 2500",
   "uwsm app -- awww-daemon && awww restore",
   "uwsm app -- qs",
 
